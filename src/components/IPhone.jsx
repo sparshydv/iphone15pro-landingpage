@@ -25,9 +25,8 @@ function Model(props) {
           material[0] !== "jlzuBkUzuJqgiAK" &&
           material[0] !== "xNrofRCqOXXHVZt"
         ) {
-          material[1].color = new THREE.Color(props.item.color[0]);
+          material[1].color.set(props.item.color[0]);
         }
-        material[1].needsUpdate = true;
       });
     }, [materials, props.item]);
   

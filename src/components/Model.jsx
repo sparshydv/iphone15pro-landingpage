@@ -6,7 +6,7 @@ import { yellowImg } from "../utils";
 
 import * as THREE from 'three';
 import { Canvas } from "@react-three/fiber";
-import { View } from "@react-three/drei";
+import { View, Preload } from "@react-three/drei";
 import { models, sizes } from "../constants";
 import { animateWithGsapTimeline } from "../utils/animations";
 
@@ -60,7 +60,7 @@ const Model = () => {
         </h1>
 
         <div className="flex flex-col items-center mt-5">
-          <div className="w-full h-[75vh] md:h-[90vh] overflow-hidden relative">
+          <div id="three-container" className="w-full h-[75vh] md:h-[90vh] overflow-hidden relative">
             <ModelView 
               index={1}
               groupRef={small}
@@ -91,9 +91,11 @@ const Model = () => {
                 right: 0,
                 overflow: 'hidden'
               }}
-              eventSource={document.getElementById('root')}
+              eventSource={document.getElementById('three-container')}
+              dpr={[1, 2]}
             >
               <View.Port />
+              <Preload all />
             </Canvas>
           </div>
 

@@ -85,3 +85,50 @@ export const footerLinks = [
   "Legal",
   "Site Map",
 ];
+
+export const footerGrid = [
+  {
+    title: "Shop and Learn",
+    links: ["Store", "Mac", "iPad", "iPhone", "Watch", "AirPods", "TV & Home", "AirTag", "Accessories", "Gift Cards"],
+  },
+  {
+    title: "Apple Wallet",
+    links: ["Wallet", "Apple Card", "Apple Pay", "Apple Cash"],
+  },
+  {
+    title: "Account",
+    links: ["Manage Your Apple ID", "Apple Store Account", "iCloud.com"],
+  },
+  {
+    title: "Entertainment",
+    links: ["Apple One", "Apple TV+", "Apple Music", "Apple Arcade", "Apple Fitness+", "Apple News+", "Apple Podcasts", "Apple Books"],
+  },
+  {
+    title: "Apple Store",
+    links: ["Find a Store", "Genius Bar", "Today at Apple", "Group Reservations", "Apple Camp", "Apple Store App", "Certified Refurbished", "Apple Trade In", "Financing", "Order Status", "Shopping Help"],
+  },
+  {
+    title: "For Business",
+    links: ["Apple and Business", "Shop for Business"],
+  },
+  {
+    title: "For Education",
+    links: ["Apple and Education", "Shop for K-12", "Shop for College"],
+  },
+  {
+    title: "For Healthcare",
+    links: ["Apple in Healthcare", "Health on Apple Watch", "Health Records on iPhone"],
+  },
+  {
+    title: "For Government",
+    links: ["Shop for Government", "Shop for Veterans and Military"],
+  },
+  {
+    title: "Apple Values",
+    links: ["Accessibility", "Education", "Environment", "Inclusion and Diversity", "Privacy", "Racial Equity and Justice", "Supply Chain"],
+  },
+  {
+    title: "About Apple",
+    links: ["Newsroom", "Apple Leadership", "Career Opportunities", "Investors", "Ethics & Compliance", "Events", "Contact Apple"],
+  },
+];
